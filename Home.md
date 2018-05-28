@@ -1,10 +1,9 @@
-Welcome to the rails-workshop-2018 wiki!
+¡Bienvenido al wiki del workshop de React + Ruby on Rails API!
 
-Lista de pasos del workshop
+En este workshop vamos a construir una aplicación sencilla basada en la aplicación Trello. La idea es que esa aplicación permita gestionar Boards, Listas y Tarjetas.
 
 ### Día 1
-
-Aplicación react!
+[Aplicación React](https://github.com/wyeworks/react-workshop-2018/wiki)
 
 ### Día 2
 
